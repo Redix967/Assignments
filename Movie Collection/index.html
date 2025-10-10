@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Collection</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f3e9;
+            padding: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .collection-card {
+            max-width: 960px;
+            width: 100%;
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            padding: 24px;
+        }
+
+        .main-heading-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #1f2937;
+            color: #FFFFFF;
+            font-size: 3rem;
+            font-weight: bold;
+            font-family: Arial, sans-serif;
+            min-height: 150px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 24px;
+        }
+
+        .page-description {
+            font-size: 1rem;
+            color: #6b7280;
+            margin-bottom: 24px;
+            text-align: center;
+        }
+
+        .table-container {
+            overflow-x: auto;
+        }
+        
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            color: #4b5563;
+        }
+        
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #f3f4f6;
+            font-weight: 600;
+            color: #374151;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="collection-card">
+        <div class="main-heading-container">
+            My Movie Collection
+        </div>
+
+        <p class="page-description">A simple table to display a list of my favorite movies.</p>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Director</th>
+                        <th>Year</th>
+                        <th>Genre</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Inception</td>
+                        <td>Christopher Nolan</td>
+                        <td>2010</td>
+                        <td>Sci-Fi</td>
+                    </tr>
+                    <tr>
+                        <td>Parasite</td>
+                        <td>Bong Joon Ho</td>
+                        <td>2019</td>
+                        <td>Thriller/Comedy</td>
+                    </tr>
+                    <tr>
+                        <td>The Shawshank Redemption</td>
+                        <td>Frank Darabont</td>
+                        <td>1994</td>
+                        <td>Drama</td>
+                    </tr>
+                    <tr>
+                        <td>Spirited Away</td>
+                        <td>Hayao Miyazaki</td>
+                        <td>2001</td>
+                        <td>Animation</td>
+                    </tr>
+                    <tr>
+                        <td>Pulp Fiction</td>
+                        <td>Quentin Tarantino</td>
+                        <td>1994</td>
+                        <td>Crime/Drama</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

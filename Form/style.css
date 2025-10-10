@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Boldonse&family=Exo+2:ital,wght@0,100..900;1,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=WDXL+Lubrifont+TC&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    overflow: hidden;
+    user-select: none;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Main area */
+
+.container {
+    height: 100vh;
+    width: 100%;
+    background-color: #EEEFE0;
+    /* z-index: -2; */
+}
+
+/* Background design */
+
+.circle1 {
+    width: 100%;
+    height: 100%;
+    background-color: #EEEFE0;
+    border-radius: 50%;
+    position: absolute;
+    left: -50%;
+    box-shadow:
+        0px 0px 0px 60px #D1D8BE,
+        70px 0px 0px 60px #A7C1A8,
+        140px 0px 0px 60px #819A91;
+    /* z-index: -1; */
+}
+
+/* form */
+
+.form {
+    z-index: 1000;
+    position: absolute;
+    height: 500px;
+    width: 400px;
+    background-color: #aec8a43e;
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    box-shadow: 0px 4px 10px black;
+    top: 50%;
+    left: 50%;
+    transform: translateY(calc(-50% + 2.5rem)) translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* gap: 20px; */
+}
+
+/* title */
+
+.container h2 {
+    position: absolute;
+    z-index: 1001;
+    font-size: 5rem;
+    color: #3B3B1A;
+    font-weight: 900;
+    letter-spacing: 1px;
+    left: 50%;
+    top: 13.5%;
+    transform: translateX(-50%);
+    /* position: relative; */
+    /* text-decoration: underline; */
+
+}
+
+.container h2::after {
+    content: "";
+    width: 100%;
+    bottom: 0;
+    right: 0;
+    border: 3px solid #3b3b1a;
+    position: absolute;
+    border-radius: 50%;
+    /* display: block; */
+    /* height: ; */
+}
+
+.form form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+.form .input {
+    width: 100%;
+    height: 40px;
+    padding: 1.2px;
+    /* background-color: aqua; */
+    position: relative;
+    margin: 5px 0px;
+}
+
+.form .input input {
+    width: 100%;
+    height: 100%;
+    outline: none;
+    border: 2px solid #3B3B1A;
+    border-radius: 10px;
+    background-color: transparent;
+    font-size: 13px;
+    color: #3B3B1A;
+    text-align: left;
+    padding: 0px 10px;
+}
+
+.form .input label {
+    position: absolute;
+    right: 10px;
+    font-size: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.form .input i {
+    position: absolute;
+}
+
+.form .input .submit {
+    background-color: #3B3B1A;
+    color: #aec8a4;
+    text-align: center;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+    width: 80%;
+    margin-left: 10%;
+}
+
+.form .input .submit:hover {
+    background-color: #3b3b1a8e;
+    color: #3B3B1A;
+    font-size: 18px;
+}
+
+.form .check {
+    width: 100%;
+    color: #3b3b1a;
+}
+
+.form .check span a {
+    text-decoration: none;
+}
+
+.form .check span {
+    margin-left: 20px;
+}

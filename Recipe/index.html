@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easy Vegan Chili</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f3e9;
+            padding: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .recipe-card {
+            max-width: 960px;
+            width: 100%;
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            display: flex;
+        }
+
+        .image-section {
+            width: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #222222;
+            color: #FFFFFF;
+            font-size: 3rem;
+            font-weight: bold;
+            font-family: Arial, sans-serif;
+            min-height: 400px;
+            text-align: center;
+        }
+
+        .content-section {
+            width: 50%;
+            padding: 24px;
+        }
+
+        .recipe-title {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #1f2937;
+            margin-bottom: 8px;
+        }
+
+        .recipe-description {
+            font-size: 0.875rem;
+            color: #6b7280;
+            margin-bottom: 24px;
+        }
+
+        .quick-facts {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            color: #4b5563;
+            margin-bottom: 24px;
+        }
+
+        .quick-facts>div {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .section-heading {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #374151;
+            margin-bottom: 12px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            color: #4b5563;
+        }
+
+        th,
+        td {
+            padding: 8px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        ol {
+            list-style-type: decimal;
+            padding-left: 20px;
+            color: #4b5563;
+        }
+
+        ol li {
+            margin-bottom: 12px;
+        }
+
+        .nutritional-info-box {
+            background-color: #f9fafb;
+            border-radius: 8px;
+            padding: 16px;
+            color: #4b5563;
+        }
+
+        .nutritional-info-box p {
+            margin-bottom: 4px;
+        }
+
+        .nutritional-info-box strong {
+            font-weight: bold;
+        }
+
+        .note {
+            font-size: 0.75rem;
+            color: #9ca3af;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-100 p-4 sm:p-8 flex items-center justify-center min-h-screen">
+
+    <div class="recipe-card">
+        <div class="image-section">
+            the dish
+        </div>
+
+        <div class="content-section">
+            <h1 class="recipe-title">Easy Vegan Chili</h1>
+            <p class="recipe-description">A hearty and simple recipe for a comforting vegan chili.</p>
+
+            <div class="quick-facts">
+                <div>
+                    <span style="color: #ef4444; font-size: 1.125rem;">⏱️</span>
+                    <span>Prep: 15 min</span>
+                </div>
+                <div>
+                    <span style="color: #ef4444; font-size: 1.125rem;">🔥</span>
+                    <span>Cook: 40 min</span>
+                </div>
+                <div>
+                    <span style="color: #ef4444; font-size: 1.125rem;">🍽️</span>
+                    <span>Servings: 6</span>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="section-heading">Ingredients</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Quantity</th>
+                            <th>Ingredient</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2 tbsp</td>
+                            <td>olive oil</td>
+                        </tr>
+                        <tr>
+                            <td>1 large</td>
+                            <td>onion, diced</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>bell peppers (any color), chopped</td>
+                        </tr>
+                        <tr>
+                            <td>3 cloves</td>
+                            <td>garlic, minced</td>
+                        </tr>
+                        <tr>
+                            <td>1 (15 oz) can</td>
+                            <td>black beans, rinsed</td>
+                        </tr>
+                        <tr>
+                            <td>1 (15 oz) can</td>
+                            <td>kidney beans, rinsed</td>
+                        </tr>
+                        <tr>
+                            <td>1 (15 oz) can</td>
+                            <td>diced tomatoes</td>
+                        </tr>
+                        <tr>
+                            <td>1 cup</td>
+                            <td>vegetable broth</td>
+                        </tr>
+                        <tr>
+                            <td>1 tbsp</td>
+                            <td>chili powder</td>
+                        </tr>
+                        <tr>
+                            <td>1 tsp</td>
+                            <td>cumin</td>
+                        </tr>
+                        <tr>
+                            <td>1/2 tsp</td>
+                            <td>smoked paprika</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div>
+                <h2 class="section-heading">Instructions</h2>
+                <ol>
+                    <li>Heat olive oil in a large pot or Dutch oven over medium heat. Add onion and bell peppers, and
+                        cook until softened, about 5-7 minutes.</li>
+                    <li>Stir in minced garlic, chili powder, cumin, and smoked paprika. Cook for 1 minute until
+                        fragrant.</li>
+                    <li>Add the black beans, kidney beans, diced tomatoes (with liquid), and vegetable broth. Stir to
+                        combine.</li>
+                    <li>Bring the mixture to a boil, then reduce heat to low, cover, and let it simmer for at least 30
+                        minutes, or up to an hour for deeper flavor.</li>
+                    <li>Season with salt and pepper to taste. Serve hot with your favorite toppings.</li>
+                </ol>
+            </div>
+
+            <div>
+                <h2 class="section-heading">Nutritional Information</h2>
+                <div class="nutritional-info-box">
+                    <p><strong>Total Calories:</strong> ~1034</p>
+                    <p><strong>Calories per serving:</strong> ~172</p>
+                    <p class="note">Note: This is an estimated calculation based on general values.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

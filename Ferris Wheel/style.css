@@ -1,0 +1,110 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #000000;
+    margin: 0;
+    overflow: hidden;
+}
+
+.wheel {
+    position: relative;
+    width: 500px;
+    height: 500px;
+    border: 5px solid #ffffff;
+    border-radius: 50%;
+    animation: rotateWheel 25s linear infinite;
+}
+
+.dot {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+}
+
+.cabin-holder {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+}
+
+.spoke {
+    position: absolute;
+    width: 2px;
+    height: 250px;
+    background: #666;
+    transform-origin: bottom;
+    transform: translateY(-250px) translateX(-50%);
+}
+
+.cabin-holder:nth-of-type(1) { transform: rotate(0deg); }
+.cabin-holder:nth-of-type(2) { transform: rotate(60deg); }
+.cabin-holder:nth-of-type(3) { transform: rotate(120deg); }
+.cabin-holder:nth-of-type(4) { transform: rotate(180deg); }
+.cabin-holder:nth-of-type(5) { transform: rotate(240deg); }
+.cabin-holder:nth-of-type(6) { transform: rotate(300deg); }
+
+.cabin {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    border: 2px solid #fff;
+    border-radius: 5px;
+    transform: translateY(-250px) translateX(-50%);
+    animation-name: keepUpright;
+    animation-duration: 25s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+.cabin-holder:nth-of-type(1) .cabin {
+    background-color: #ff4757;
+    animation: keepUpright 25s linear infinite, glow-1 2.5s ease-in-out infinite alternate;
+}
+.cabin-holder:nth-of-type(2) .cabin {
+    background-color: #ffa502;
+    animation: keepUpright 25s linear infinite, glow-2 2.5s ease-in-out infinite alternate;
+}
+.cabin-holder:nth-of-type(3) .cabin {
+    background-color: #2ed573;
+    animation: keepUpright 25s linear infinite, glow-3 2.5s ease-in-out infinite alternate;
+}
+.cabin-holder:nth-of-type(4) .cabin {
+    background-color: #1e90ff;
+    animation: keepUpright 25s linear infinite, glow-4 2.5s ease-in-out infinite alternate;
+}
+.cabin-holder:nth-of-type(5) .cabin {
+    background-color: #5352ed;
+    animation: keepUpright 25s linear infinite, glow-5 2.5s ease-in-out infinite alternate;
+}
+.cabin-holder:nth-of-type(6) .cabin {
+    background-color: #ff69b4;
+    animation: keepUpright 25s linear infinite, glow-6 2.5s ease-in-out infinite alternate;
+}
+
+
+@keyframes rotateWheel {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes keepUpright {
+    from { transform: translateY(-250px) translateX(-50%) rotate(0deg); }
+    to { transform: translateY(-250px) translateX(-50%) rotate(-360deg); }
+}
+
+@keyframes glow-1 { to { box-shadow: 0 0 10px #ff4757, 0 0 20px #ff4757, 0 0 30px #fff; }}
+@keyframes glow-2 { to { box-shadow: 0 0 10px #ffa502, 0 0 20px #ffa502, 0 0 30px #fff; }}
+@keyframes glow-3 { to { box-shadow: 0 0 10px #2ed573, 0 0 20px #2ed573, 0 0 30px #fff; }}
+@keyframes glow-4 { to { box-shadow: 0 0 10px #1e90ff, 0 0 20px #1e90ff, 0 0 30px #fff; }}
+@keyframes glow-5 { to { box-shadow: 0 0 10px #5352ed, 0 0 20px #5352ed, 0 0 30px #fff; }}
+@keyframes glow-6 { to { box-shadow: 0 0 10px #ff69b4, 0 0 20px #ff69b4, 0 0 30px #fff; }}

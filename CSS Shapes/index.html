@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Shapes with Grid</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #121212;
+            color: #ecf0f1;
+            margin: 0;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            font-weight: 300;
+            letter-spacing: 2px;
+            color: #9b59b6;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 30px;
+            max-width: 900px;
+            margin: 40px auto;
+        }
+
+        .shape-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #1e1e1e;
+            border-radius: 10px;
+            min-height: 150px;
+            padding: 20px;
+            transition: background-color 0.3s;
+        }
+
+        .shape-container:hover {
+            background-color: #2a2a2a;
+        }
+
+        .square {
+            width: 80px;
+            height: 80px;
+            background-color: #e74c3c;
+        }
+
+        .circle {
+            width: 80px;
+            height: 80px;
+            background-color: #3498db;
+            border-radius: 50%;
+        }
+
+        .triangle {
+            width: 0;
+            height: 0;
+            border-left: 45px solid transparent;
+            border-right: 45px solid transparent;
+            border-bottom: 80px solid #2ecc71;
+        }
+
+        .oval {
+            width: 100px;
+            height: 60px;
+            background-color: #f1c40f;
+            border-radius: 50%;
+        }
+
+        .trapezoid {
+            width: 80px;
+            height: 0;
+            border-bottom: 60px solid #e67e22;
+            border-left: 30px solid transparent;
+            border-right: 30px solid transparent;
+        }
+
+        .parallelogram {
+            width: 90px;
+            height: 60px;
+            background-color: #1abc9c;
+            transform: skewX(-20deg);
+        }
+
+        .star {
+            width: 0;
+            height: 0;
+            border-left: 40px solid transparent;
+            border-right: 40px solid transparent;
+            border-bottom: 70px solid #ecf0f1;
+            position: relative;
+        }
+        .star:after {
+            content: '';
+            width: 0;
+            height: 0;
+            border-left: 40px solid transparent;
+            border-right: 40px solid transparent;
+            border-top: 70px solid #ecf0f1;
+            position: absolute;
+            top: 23px;
+            left: -40px;
+        }
+        
+        .heart {
+            width: 70px;
+            height: 70px;
+            background-color: #e74c3c;
+            transform: rotate(-45deg);
+            position: relative;
+        }
+        .heart::before,
+        .heart::after {
+            content: '';
+            width: 70px;
+            height: 70px;
+            background-color: #e74c3c;
+            border-radius: 50%;
+            position: absolute;
+        }
+        .heart::before {
+            top: -35px;
+            left: 0;
+        }
+        .heart::after {
+            top: 0;
+            left: 35px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>CSS Shapes Gallery</h1>
+
+    <div class="grid-container">
+        <div class="shape-container"><div class="square"></div></div>
+        <div class="shape-container"><div class="circle"></div></div>
+        <div class="shape-container"><div class="triangle"></div></div>
+        <div class="shape-container"><div class="oval"></div></div>
+        <div class="shape-container"><div class="trapezoid"></div></div>
+        <div class="shape-container"><div class="parallelogram"></div></div>
+        <div class="shape-container"><div class="star"></div></div>
+        <div class="shape-container"><div class="heart"></div></div>
+    </div>
+
+</body>
+</html>

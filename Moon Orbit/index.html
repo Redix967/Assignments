@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earth and Moon Orbit</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #000;
+            background-image: url('https://www.solarsystemscope.com/textures/download/2k_stars_milky_way.jpg');
+            background-size: cover;
+            overflow: hidden;
+        }
+
+        .earth {
+            width: 200px;
+            height: 200px;
+            position: absolute;
+            background-image: url('https://www.solarsystemscope.com/textures/download/2k_earth_daymap.jpg');
+            background-size: cover;
+            border-radius: 50%;
+            box-shadow: 
+                -10px -10px 30px 5px rgba(255, 255, 255, 0.15) inset, 
+                0 0 20px 5px rgba(0, 191, 255, 0.5);
+            animation: spin 60s linear infinite;
+        }
+
+        .orbit {
+            width: 400px;
+            height: 400px;
+            position: absolute;
+            border-radius: 50%;
+            animation: spin 20s linear infinite;
+        }
+
+        .moon {
+            width: 50px;
+            height: 50px;
+            background-image: url('https://www.solarsystemscope.com/textures/download/2k_moon.jpg');
+            background-size: cover;
+            border-radius: 50%;
+            position: absolute;
+            top: -25px; /* (height / -2) to center it on the path */
+            left: 50%;
+            transform: translateX(-50%);
+            box-shadow: 0 0 15px 2px rgba(255, 255, 255, 0.7);
+        }
+
+        @keyframes spin {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="earth"></div>
+    <div class="orbit">
+        <div class="moon"></div>
+    </div>
+
+</body>
+</html>
+
